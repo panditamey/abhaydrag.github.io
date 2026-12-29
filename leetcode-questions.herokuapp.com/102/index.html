@@ -1,7 +1,7 @@
 
 
 <!DOCTYPE html>
-<html>
+<html lang="en">
 
 <!-- Mirrored from leetcode-questions.herokuapp.com/102/ by HTTrack Website Copier/3.x [XR&CO'2014], Sat, 30 Oct 2021 15:41:07 GMT -->
 <!-- Added by HTTrack --><meta http-equiv="content-type" content="text/html;charset=utf-8" /><!-- /Added by HTTrack -->
@@ -10,9 +10,12 @@
 	<meta content="utf-8" http-equiv="encoding">
 
 	<title>Leetcode Questions</title>
-	<link rel = "stylesheet" href = "../../fonts.googleapis.com/icone91f.css?family=Material+Icons">
-	<link rel="stylesheet" type="text/css" href="../static/css/materialize.min.ec1df3ba4997.css">
-	<script type="text/javascript" src="../static/js/materialize.min.87d84bf8b4cc.js"></script>
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta name="theme-color" content="#ffc51f">
+	<script>
+	  try { const t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch {}
+	</script>
+	<link rel="stylesheet" href="../static/ui/style.css">
 
 
 	<!-- Global site tag (gtag.js) - Google Analytics -->
@@ -29,867 +32,270 @@
 	<script data-ad-client="ca-pub-3467618471422025" async src="../../pagead2.googlesyndication.com/pagead/js/f.txt"></script>
 
 </head>
-<body>
+<body data-base="../" data-company="102">
+<header class="top">
+  <a class="brand" href="../">LeetCode by company</a>
+  <div class="top-links">
+    <a class="icon" href="https://github.com/panditamey/abhaydrag.github.io" aria-label="Source code on GitHub" title="Source code on GitHub">
+      <svg viewBox="0 0 16 16" width="24" height="24" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
+    </a>
+    <a class="icon" href="https://linkedin.com/in/ameypandit" aria-label="Amey Pandit on LinkedIn" title="LinkedIn">
+      <svg viewBox="0 0 16 16" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854V1.146zm4.943 12.248V6.169H2.542v7.225h2.401zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248-.822 0-1.359.54-1.359 1.248 0 .694.521 1.248 1.327 1.248h.016zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016a5.54 5.54 0 0 1 .016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225h2.4z"/></svg>
+    </a>
+    <a href="https://ameyp.in">ameyp.in</a>
+    <button id="theme" type="button">Dark mode</button>
+  </div>
+</header>
 
-	
+<div class="layout">
+  <nav class="companies" aria-label="Companies">
+    <input id="company-search" type="search" placeholder="Find a company" aria-label="Find a company">
+    <ul id="company-list"><li><a href="../">All companies<span>1445</span></a></li>
+<li><a href="../1/">Accolite<span>1</span></a></li>
+<li><a href="../2/">Adobe<span>235</span></a></li>
+<li><a href="../3/">Aetion<span>3</span></a></li>
+<li><a href="../4/">Affinity<span>1</span></a></li>
+<li><a href="../5/">Affirm<span>12</span></a></li>
+<li><a href="../6/">Airbnb<span>59</span></a></li>
+<li><a href="../7/">Airtel<span>1</span></a></li>
+<li><a href="../8/">Akamai<span>1</span></a></li>
+<li><a href="../9/">Akuna Capital<span>23</span></a></li>
+<li><a href="../10/">Akuna<span>1</span></a></li>
+<li><a href="../11/">Alation<span>1</span></a></li>
+<li><a href="../12/">Alibaba<span>35</span></a></li>
+<li><a href="../13/">Amazon<span>780</span></a></li>
+<li><a href="../14/">American Express<span>3</span></a></li>
+<li><a href="../15/">Appdynamics<span>8</span></a></li>
+<li><a href="../16/">Apple<span>366</span></a></li>
+<li><a href="../17/">Arista Networks<span>5</span></a></li>
+<li><a href="../18/">Arista<span>1</span></a></li>
+<li><a href="../19/">Asana<span>6</span></a></li>
+<li><a href="../20/">Atlassian<span>53</span></a></li>
+<li><a href="../21/">Audible<span>16</span></a></li>
+<li><a href="../22/">Baidu<span>25</span></a></li>
+<li><a href="../23/">Barclays<span>6</span></a></li>
+<li><a href="../24/">Blackrock<span>6</span></a></li>
+<li><a href="../25/">Blizzard<span>1</span></a></li>
+<li><a href="../26/">Bloomberg<span>348</span></a></li>
+<li><a href="../27/">Bloomreach<span>1</span></a></li>
+<li><a href="../28/">Bookingcom<span>5</span></a></li>
+<li><a href="../29/">Booking<span>1</span></a></li>
+<li><a href="../30/">Box<span>8</span></a></li>
+<li><a href="../31/">Bytedancetoutiao<span>1</span></a></li>
+<li><a href="../32/">Bytedance<span>116</span></a></li>
+<li><a href="../33/">C3 Iot<span>2</span></a></li>
+<li><a href="../34/">C3ai<span>2</span></a></li>
+<li><a href="../35/">Capital One<span>17</span></a></li>
+<li><a href="../36/">Cisco<span>68</span></a></li>
+<li><a href="../37/">Citadel<span>41</span></a></li>
+<li><a href="../38/">Citrix<span>12</span></a></li>
+<li><a href="../39/">Cloudera<span>8</span></a></li>
+<li><a href="../40/">Clutter<span>1</span></a></li>
+<li><a href="../41/">Codenation<span>1</span></a></li>
+<li><a href="../42/">Cohesity<span>12</span></a></li>
+<li><a href="../43/">Coupang<span>13</span></a></li>
+<li><a href="../44/">Coursera<span>15</span></a></li>
+<li><a href="../45/">Cruise Automation<span>15</span></a></li>
+<li><a href="../46/">Databricks<span>18</span></a></li>
+<li><a href="../47/">Dataminr<span>4</span></a></li>
+<li><a href="../48/">De Shaw<span>3</span></a></li>
+<li><a href="../49/">Deliveryhero<span>1</span></a></li>
+<li><a href="../50/">Dell<span>3</span></a></li>
+<li><a href="../51/">Deutsche Bank<span>3</span></a></li>
+<li><a href="../52/">Didi<span>9</span></a></li>
+<li><a href="../53/">Docusign<span>9</span></a></li>
+<li><a href="../54/">Doordash<span>22</span></a></li>
+<li><a href="../55/">Drawbridge<span>6</span></a></li>
+<li><a href="../56/">Dropbox<span>22</span></a></li>
+<li><a href="../57/">Druva<span>1</span></a></li>
+<li><a href="../58/">Ebay<span>123</span></a></li>
+<li><a href="../59/">Electronic Arts<span>5</span></a></li>
+<li><a href="../60/">Emc<span>1</span></a></li>
+<li><a href="../61/">Epic Systems<span>6</span></a></li>
+<li><a href="../62/">Evernote<span>4</span></a></li>
+<li><a href="../63/">Expedia<span>47</span></a></li>
+<li><a href="../64/">F5 Networks<span>1</span></a></li>
+<li><a href="../65/">Facebook<span>556</span></a></li>
+<li><a href="../66/">Factset<span>7</span></a></li>
+<li><a href="../67/">Fallible<span>1</span></a></li>
+<li><a href="../68/">Fidessa<span>1</span></a></li>
+<li><a href="../69/">Flexport<span>1</span></a></li>
+<li><a href="../70/">Flipkart<span>13</span></a></li>
+<li><a href="../71/">Forusall<span>2</span></a></li>
+<li><a href="../72/">Garena<span>3</span></a></li>
+<li><a href="../73/">Ge Digital<span>2</span></a></li>
+<li><a href="../74/">Gilt Groupe<span>1</span></a></li>
+<li><a href="../75/">Godaddy<span>17</span></a></li>
+<li><a href="../76/">Goldman Sachs<span>112</span></a></li>
+<li><a href="../77/">Google<span>865</span></a></li>
+<li><a href="../78/">Grab<span>14</span></a></li>
+<li><a href="../79/">Groupon<span>8</span></a></li>
+<li><a href="../80/">Gsn Games<span>5</span></a></li>
+<li><a href="../81/">Hbo<span>4</span></a></li>
+<li><a href="../82/">Helix<span>1</span></a></li>
+<li><a href="../83/">Honey<span>1</span></a></li>
+<li><a href="../84/">Hotstar<span>1</span></a></li>
+<li><a href="../85/">Houzz<span>18</span></a></li>
+<li><a href="../86/">Hrt<span>3</span></a></li>
+<li><a href="../87/">Huawei<span>17</span></a></li>
+<li><a href="../88/">Hulu<span>17</span></a></li>
+<li><a href="../89/">Ibm<span>12</span></a></li>
+<li><a href="../90/">Iit Bombay<span>1</span></a></li>
+<li><a href="../91/">Indeed<span>25</span></a></li>
+<li><a href="../92/">Infosys<span>2</span></a></li>
+<li><a href="../93/">Inmobi<span>1</span></a></li>
+<li><a href="../94/">Intel<span>11</span></a></li>
+<li><a href="../95/">Intuit<span>24</span></a></li>
+<li><a href="../96/">Ixl<span>15</span></a></li>
+<li><a href="../97/">Jane Street<span>1</span></a></li>
+<li><a href="../98/">Jingchi<span>1</span></a></li>
+<li><a href="../99/">Jp Morgan Chase<span>1</span></a></li>
+<li><a href="../100/">Jpmorgan<span>22</span></a></li>
+<li><a href="../101/">Jump Trading<span>1</span></a></li>
+<li><a href="../102/" aria-current="page">Kakao<span>1</span></a></li>
+<li><a href="../103/">Karat<span>4</span></a></li>
+<li><a href="../104/">Leap Motion<span>1</span></a></li>
+<li><a href="../105/">Limebike<span>1</span></a></li>
+<li><a href="../106/">Linkedin<span>140</span></a></li>
+<li><a href="../107/">Liveramp<span>8</span></a></li>
+<li><a href="../108/">Lyft<span>53</span></a></li>
+<li><a href="../109/">Machine Zone<span>2</span></a></li>
+<li><a href="../110/">Machinezone<span>1</span></a></li>
+<li><a href="../111/">Maq Software<span>1</span></a></li>
+<li><a href="../112/">Mathworks<span>40</span></a></li>
+<li><a href="../113/">Mckinsey<span>1</span></a></li>
+<li><a href="../114/">Medianet<span>2</span></a></li>
+<li><a href="../115/">Meituan<span>1</span></a></li>
+<li><a href="../116/">Microsoft<span>514</span></a></li>
+<li><a href="../117/">Microstrategy<span>1</span></a></li>
+<li><a href="../118/">Morgan Stanley<span>12</span></a></li>
+<li><a href="../119/">National Instruments<span>1</span></a></li>
+<li><a href="../120/">Netease<span>6</span></a></li>
+<li><a href="../121/">Netflix<span>8</span></a></li>
+<li><a href="../122/">Netsuite<span>2</span></a></li>
+<li><a href="../123/">Nutanix<span>38</span></a></li>
+<li><a href="../124/">Nvidia<span>24</span></a></li>
+<li><a href="../125/">Opendoor<span>3</span></a></li>
+<li><a href="../126/">Oracle<span>214</span></a></li>
+<li><a href="../127/">Palantir Technologies<span>20</span></a></li>
+<li><a href="../128/">Palantir<span>1</span></a></li>
+<li><a href="../129/">Paypal<span>59</span></a></li>
+<li><a href="../130/">Paytm<span>1</span></a></li>
+<li><a href="../131/">Phonepe<span>1</span></a></li>
+<li><a href="../132/">Pinterest<span>42</span></a></li>
+<li><a href="../133/">Pocket Gems<span>21</span></a></li>
+<li><a href="../134/">Point72<span>5</span></a></li>
+<li><a href="../135/">Ponyai<span>4</span></a></li>
+<li><a href="../136/">Poshmark<span>2</span></a></li>
+<li><a href="../137/">Postmates<span>9</span></a></li>
+<li><a href="../138/">Poynt<span>1</span></a></li>
+<li><a href="../139/">Pramp<span>1</span></a></li>
+<li><a href="../140/">Pure Storage<span>12</span></a></li>
+<li><a href="../141/">Qualcomm<span>11</span></a></li>
+<li><a href="../142/">Qualtrics<span>27</span></a></li>
+<li><a href="../143/">Quantcast<span>1</span></a></li>
+<li><a href="../144/">Quip<span>12</span></a></li>
+<li><a href="../145/">Quora<span>30</span></a></li>
+<li><a href="../146/">Rackspace<span>1</span></a></li>
+<li><a href="../147/">Radius<span>2</span></a></li>
+<li><a href="../148/">Reddit<span>5</span></a></li>
+<li><a href="../149/">Redfin<span>9</span></a></li>
+<li><a href="../150/">Riot Games<span>4</span></a></li>
+<li><a href="../151/">Robinhood<span>11</span></a></li>
+<li><a href="../152/">Roblox<span>22</span></a></li>
+<li><a href="../153/">Rubrik<span>8</span></a></li>
+<li><a href="../154/">Salesforce<span>70</span></a></li>
+<li><a href="../155/">Samsung<span>25</span></a></li>
+<li><a href="../156/">Sapient<span>1</span></a></li>
+<li><a href="../157/">Sap<span>38</span></a></li>
+<li><a href="../158/">Servicenow<span>24</span></a></li>
+<li><a href="../159/">Snapchat<span>88</span></a></li>
+<li><a href="../160/">Snapdeal<span>1</span></a></li>
+<li><a href="../161/">Splunk<span>18</span></a></li>
+<li><a href="../162/">Spotify<span>18</span></a></li>
+<li><a href="../163/">Square<span>24</span></a></li>
+<li><a href="../164/">Sumologic<span>7</span></a></li>
+<li><a href="../165/">Symantec<span>1</span></a></li>
+<li><a href="../166/">Tableau<span>14</span></a></li>
+<li><a href="../167/">Tandemg<span>1</span></a></li>
+<li><a href="../168/">Tencent<span>27</span></a></li>
+<li><a href="../169/">Tesla<span>13</span></a></li>
+<li><a href="../170/">Thumbtack<span>1</span></a></li>
+<li><a href="../171/">Traveloka<span>1</span></a></li>
+<li><a href="../172/">Tripadvisor<span>16</span></a></li>
+<li><a href="../173/">Triplebyte<span>4</span></a></li>
+<li><a href="../174/">Turvo<span>2</span></a></li>
+<li><a href="../175/">Twilio<span>17</span></a></li>
+<li><a href="../176/">Twitch<span>14</span></a></li>
+<li><a href="../177/">Twitter<span>82</span></a></li>
+<li><a href="../178/">Two Sigma<span>19</span></a></li>
+<li><a href="../179/">Uber<span>308</span></a></li>
+<li><a href="../180/">Uipath<span>2</span></a></li>
+<li><a href="../181/">United Health Group<span>2</span></a></li>
+<li><a href="../182/">Valve<span>2</span></a></li>
+<li><a href="../183/">Virtu<span>4</span></a></li>
+<li><a href="../184/">Visa<span>39</span></a></li>
+<li><a href="../185/">Vmware<span>102</span></a></li>
+<li><a href="../186/">Walmart<span>1</span></a></li>
+<li><a href="../187/">Wayfair<span>23</span></a></li>
+<li><a href="../188/">Wish<span>33</span></a></li>
+<li><a href="../189/">Works Applications<span>5</span></a></li>
+<li><a href="../190/">Yahoo<span>114</span></a></li>
+<li><a href="../191/">Yandex<span>46</span></a></li>
+<li><a href="../192/">Yatra<span>1</span></a></li>
+<li><a href="../193/">Yelp<span>36</span></a></li>
+<li><a href="../194/">Zalando<span>1</span></a></li>
+<li><a href="../195/">Zappos<span>2</span></a></li>
+<li><a href="../196/">Zenefits<span>21</span></a></li>
+<li><a href="../197/">Zillow<span>37</span></a></li>
+<li><a href="../198/">Zoho<span>5</span></a></li>
+<li><a href="../199/">Zscaler<span>1</span></a></li>
+<li><a href="../200/">Zulily<span>10</span></a></li></ul>
+  </nav>
 
-	
-	<nav class="nav-extended">
-    <div class="nav-wrapper" style="background-color: #e7f3ff;">
-    	<a href="../index.html" class="brand-logo" style="color: #3492ff; padding-left: 30px">🤓</a>
-	    <a href="#" data-target="mobile-demo" class="sidenav-trigger" style="color: #515151"><i class="material-icons">menu</i></a>
-	    <ul id="nav-mobile" class="right hide-on-med-and-down">
-	        <li><a href="../index.html" style="color: #515151">Home 🏠</a></li>
-	        <li><a href="../searchquestion/index.html" style="color: #515151">Search Questions 🔍</a></li>
-	        <li><a href="../../www.linkedin.com/in/rahuldecoded/index.html" style="color: #515151">LinkedIn</a></li>
-	        <!-- <li><a href="https://www.buymeacoffee.com/rahuldecoded" style="color: #515151">Support Me ❤️</a></li> -->
-    	</ul>
-    </div>
-</nav>
-
-<ul class="sidenav" id="mobile-demo">
-    <li><a href="../index.html" style="color: #515151">Home 🏠</a></li>
-	<li><a href="../searchquestion/index.html" style="color: #515151">Search Questions 🔍</a></li>
-	<li><a href="../../www.linkedin.com/in/rahuldecoded/index.html" style="color: #515151">LinkedIn</a></li>
-	<!-- <li><a href="https://www.buymeacoffee.com/rahuldecoded" style="color: #515151">Support Me ❤️</a></li> -->
-</ul>
-
-	<div class="row">
-
-      <div class="col s12 m4 l3 ">
-      	<div class="container">
-          <ol style="margin-left: 5px;">
-            
-              <li>
-                <a href="../1/index.html">Accolite</a>
-              </li>
-            
-              <li>
-                <a href="../2/index.html">Adobe</a>
-              </li>
-            
-              <li>
-                <a href="../3/index.html">Aetion</a>
-              </li>
-            
-              <li>
-                <a href="../4/index.html">Affinity</a>
-              </li>
-            
-              <li>
-                <a href="../5/index.html">Affirm</a>
-              </li>
-            
-              <li>
-                <a href="../6/index.html">Airbnb</a>
-              </li>
-            
-              <li>
-                <a href="../7/index.html">Airtel</a>
-              </li>
-            
-              <li>
-                <a href="../8/index.html">Akamai</a>
-              </li>
-            
-              <li>
-                <a href="../9/index.html">Akuna Capital</a>
-              </li>
-            
-              <li>
-                <a href="../10/index.html">Akuna</a>
-              </li>
-            
-              <li>
-                <a href="../11/index.html">Alation</a>
-              </li>
-            
-              <li>
-                <a href="../12/index.html">Alibaba</a>
-              </li>
-            
-              <li>
-                <a href="../13/index.html">Amazon</a>
-              </li>
-            
-              <li>
-                <a href="../14/index.html">American Express</a>
-              </li>
-            
-              <li>
-                <a href="../15/index.html">Appdynamics</a>
-              </li>
-            
-              <li>
-                <a href="../16/index.html">Apple</a>
-              </li>
-            
-              <li>
-                <a href="../17/index.html">Arista Networks</a>
-              </li>
-            
-              <li>
-                <a href="../18/index.html">Arista</a>
-              </li>
-            
-              <li>
-                <a href="../19/index.html">Asana</a>
-              </li>
-            
-              <li>
-                <a href="../20/index.html">Atlassian</a>
-              </li>
-            
-              <li>
-                <a href="../21/index.html">Audible</a>
-              </li>
-            
-              <li>
-                <a href="../22/index.html">Baidu</a>
-              </li>
-            
-              <li>
-                <a href="../23/index.html">Barclays</a>
-              </li>
-            
-              <li>
-                <a href="../24/index.html">Blackrock</a>
-              </li>
-            
-              <li>
-                <a href="../25/index.html">Blizzard</a>
-              </li>
-            
-              <li>
-                <a href="../26/index.html">Bloomberg</a>
-              </li>
-            
-              <li>
-                <a href="../27/index.html">Bloomreach</a>
-              </li>
-            
-              <li>
-                <a href="../28/index.html">Bookingcom</a>
-              </li>
-            
-              <li>
-                <a href="../29/index.html">Booking</a>
-              </li>
-            
-              <li>
-                <a href="../30/index.html">Box</a>
-              </li>
-            
-              <li>
-                <a href="../31/index.html">Bytedancetoutiao</a>
-              </li>
-            
-              <li>
-                <a href="../32/index.html">Bytedance</a>
-              </li>
-            
-              <li>
-                <a href="../33/index.html">C3 Iot</a>
-              </li>
-            
-              <li>
-                <a href="../34/index.html">C3ai</a>
-              </li>
-            
-              <li>
-                <a href="../35/index.html">Capital One</a>
-              </li>
-            
-              <li>
-                <a href="../36/index.html">Cisco</a>
-              </li>
-            
-              <li>
-                <a href="../37/index.html">Citadel</a>
-              </li>
-            
-              <li>
-                <a href="../38/index.html">Citrix</a>
-              </li>
-            
-              <li>
-                <a href="../39/index.html">Cloudera</a>
-              </li>
-            
-              <li>
-                <a href="../40/index.html">Clutter</a>
-              </li>
-            
-              <li>
-                <a href="../41/index.html">Codenation</a>
-              </li>
-            
-              <li>
-                <a href="../42/index.html">Cohesity</a>
-              </li>
-            
-              <li>
-                <a href="../43/index.html">Coupang</a>
-              </li>
-            
-              <li>
-                <a href="../44/index.html">Coursera</a>
-              </li>
-            
-              <li>
-                <a href="../45/index.html">Cruise Automation</a>
-              </li>
-            
-              <li>
-                <a href="../46/index.html">Databricks</a>
-              </li>
-            
-              <li>
-                <a href="../47/index.html">Dataminr</a>
-              </li>
-            
-              <li>
-                <a href="../48/index.html">De Shaw</a>
-              </li>
-            
-              <li>
-                <a href="../49/index.html">Deliveryhero</a>
-              </li>
-            
-              <li>
-                <a href="../50/index.html">Dell</a>
-              </li>
-            
-              <li>
-                <a href="../51/index.html">Deutsche Bank</a>
-              </li>
-            
-              <li>
-                <a href="../52/index.html">Didi</a>
-              </li>
-            
-              <li>
-                <a href="../53/index.html">Docusign</a>
-              </li>
-            
-              <li>
-                <a href="../54/index.html">Doordash</a>
-              </li>
-            
-              <li>
-                <a href="../55/index.html">Drawbridge</a>
-              </li>
-            
-              <li>
-                <a href="../56/index.html">Dropbox</a>
-              </li>
-            
-              <li>
-                <a href="../57/index.html">Druva</a>
-              </li>
-            
-              <li>
-                <a href="../58/index.html">Ebay</a>
-              </li>
-            
-              <li>
-                <a href="../59/index.html">Electronic Arts</a>
-              </li>
-            
-              <li>
-                <a href="../60/index.html">Emc</a>
-              </li>
-            
-              <li>
-                <a href="../61/index.html">Epic Systems</a>
-              </li>
-            
-              <li>
-                <a href="../62/index.html">Evernote</a>
-              </li>
-            
-              <li>
-                <a href="../63/index.html">Expedia</a>
-              </li>
-            
-              <li>
-                <a href="../64/index.html">F5 Networks</a>
-              </li>
-            
-              <li>
-                <a href="../65/index.html">Facebook</a>
-              </li>
-            
-              <li>
-                <a href="../66/index.html">Factset</a>
-              </li>
-            
-              <li>
-                <a href="../67/index.html">Fallible</a>
-              </li>
-            
-              <li>
-                <a href="../68/index.html">Fidessa</a>
-              </li>
-            
-              <li>
-                <a href="../69/index.html">Flexport</a>
-              </li>
-            
-              <li>
-                <a href="../70/index.html">Flipkart</a>
-              </li>
-            
-              <li>
-                <a href="../71/index.html">Forusall</a>
-              </li>
-            
-              <li>
-                <a href="../72/index.html">Garena</a>
-              </li>
-            
-              <li>
-                <a href="../73/index.html">Ge Digital</a>
-              </li>
-            
-              <li>
-                <a href="../74/index.html">Gilt Groupe</a>
-              </li>
-            
-              <li>
-                <a href="../75/index.html">Godaddy</a>
-              </li>
-            
-              <li>
-                <a href="../76/index.html">Goldman Sachs</a>
-              </li>
-            
-              <li>
-                <a href="../77/index.html">Google</a>
-              </li>
-            
-              <li>
-                <a href="../78/index.html">Grab</a>
-              </li>
-            
-              <li>
-                <a href="../79/index.html">Groupon</a>
-              </li>
-            
-              <li>
-                <a href="../80/index.html">Gsn Games</a>
-              </li>
-            
-              <li>
-                <a href="../81/index.html">Hbo</a>
-              </li>
-            
-              <li>
-                <a href="../82/index.html">Helix</a>
-              </li>
-            
-              <li>
-                <a href="../83/index.html">Honey</a>
-              </li>
-            
-              <li>
-                <a href="../84/index.html">Hotstar</a>
-              </li>
-            
-              <li>
-                <a href="../85/index.html">Houzz</a>
-              </li>
-            
-              <li>
-                <a href="../86/index.html">Hrt</a>
-              </li>
-            
-              <li>
-                <a href="../87/index.html">Huawei</a>
-              </li>
-            
-              <li>
-                <a href="../88/index.html">Hulu</a>
-              </li>
-            
-              <li>
-                <a href="../89/index.html">Ibm</a>
-              </li>
-            
-              <li>
-                <a href="../90/index.html">Iit Bombay</a>
-              </li>
-            
-              <li>
-                <a href="../91/index.html">Indeed</a>
-              </li>
-            
-              <li>
-                <a href="../92/index.html">Infosys</a>
-              </li>
-            
-              <li>
-                <a href="../93/index.html">Inmobi</a>
-              </li>
-            
-              <li>
-                <a href="../94/index.html">Intel</a>
-              </li>
-            
-              <li>
-                <a href="../95/index.html">Intuit</a>
-              </li>
-            
-              <li>
-                <a href="../96/index.html">Ixl</a>
-              </li>
-            
-              <li>
-                <a href="../97/index.html">Jane Street</a>
-              </li>
-            
-              <li>
-                <a href="../98/index.html">Jingchi</a>
-              </li>
-            
-              <li>
-                <a href="../99/index.html">Jp Morgan Chase</a>
-              </li>
-            
-              <li>
-                <a href="../100/index.html">Jpmorgan</a>
-              </li>
-            
-              <li>
-                <a href="../101/index.html">Jump Trading</a>
-              </li>
-            
-              <li>
-                <a href="index.html">Kakao</a>
-              </li>
-            
-              <li>
-                <a href="../103/index.html">Karat</a>
-              </li>
-            
-              <li>
-                <a href="../104/index.html">Leap Motion</a>
-              </li>
-            
-              <li>
-                <a href="../105/index.html">Limebike</a>
-              </li>
-            
-              <li>
-                <a href="../106/index.html">Linkedin</a>
-              </li>
-            
-              <li>
-                <a href="../107/index.html">Liveramp</a>
-              </li>
-            
-              <li>
-                <a href="../108/index.html">Lyft</a>
-              </li>
-            
-              <li>
-                <a href="../109/index.html">Machine Zone</a>
-              </li>
-            
-              <li>
-                <a href="../110/index.html">Machinezone</a>
-              </li>
-            
-              <li>
-                <a href="../111/index.html">Maq Software</a>
-              </li>
-            
-              <li>
-                <a href="../112/index.html">Mathworks</a>
-              </li>
-            
-              <li>
-                <a href="../113/index.html">Mckinsey</a>
-              </li>
-            
-              <li>
-                <a href="../114/index.html">Medianet</a>
-              </li>
-            
-              <li>
-                <a href="../115/index.html">Meituan</a>
-              </li>
-            
-              <li>
-                <a href="../116/index.html">Microsoft</a>
-              </li>
-            
-              <li>
-                <a href="../117/index.html">Microstrategy</a>
-              </li>
-            
-              <li>
-                <a href="../118/index.html">Morgan Stanley</a>
-              </li>
-            
-              <li>
-                <a href="../119/index.html">National Instruments</a>
-              </li>
-            
-              <li>
-                <a href="../120/index.html">Netease</a>
-              </li>
-            
-              <li>
-                <a href="../121/index.html">Netflix</a>
-              </li>
-            
-              <li>
-                <a href="../122/index.html">Netsuite</a>
-              </li>
-            
-              <li>
-                <a href="../123/index.html">Nutanix</a>
-              </li>
-            
-              <li>
-                <a href="../124/index.html">Nvidia</a>
-              </li>
-            
-              <li>
-                <a href="../125/index.html">Opendoor</a>
-              </li>
-            
-              <li>
-                <a href="../126/index.html">Oracle</a>
-              </li>
-            
-              <li>
-                <a href="../127/index.html">Palantir Technologies</a>
-              </li>
-            
-              <li>
-                <a href="../128/index.html">Palantir</a>
-              </li>
-            
-              <li>
-                <a href="../129/index.html">Paypal</a>
-              </li>
-            
-              <li>
-                <a href="../130/index.html">Paytm</a>
-              </li>
-            
-              <li>
-                <a href="../131/index.html">Phonepe</a>
-              </li>
-            
-              <li>
-                <a href="../132/index.html">Pinterest</a>
-              </li>
-            
-              <li>
-                <a href="../133/index.html">Pocket Gems</a>
-              </li>
-            
-              <li>
-                <a href="../134/index.html">Point72</a>
-              </li>
-            
-              <li>
-                <a href="../135/index.html">Ponyai</a>
-              </li>
-            
-              <li>
-                <a href="../136/index.html">Poshmark</a>
-              </li>
-            
-              <li>
-                <a href="../137/index.html">Postmates</a>
-              </li>
-            
-              <li>
-                <a href="../138/index.html">Poynt</a>
-              </li>
-            
-              <li>
-                <a href="../139/index.html">Pramp</a>
-              </li>
-            
-              <li>
-                <a href="../140/index.html">Pure Storage</a>
-              </li>
-            
-              <li>
-                <a href="../141/index.html">Qualcomm</a>
-              </li>
-            
-              <li>
-                <a href="../142/index.html">Qualtrics</a>
-              </li>
-            
-              <li>
-                <a href="../143/index.html">Quantcast</a>
-              </li>
-            
-              <li>
-                <a href="../144/index.html">Quip</a>
-              </li>
-            
-              <li>
-                <a href="../145/index.html">Quora</a>
-              </li>
-            
-              <li>
-                <a href="../146/index.html">Rackspace</a>
-              </li>
-            
-              <li>
-                <a href="../147/index.html">Radius</a>
-              </li>
-            
-              <li>
-                <a href="../148/index.html">Reddit</a>
-              </li>
-            
-              <li>
-                <a href="../149/index.html">Redfin</a>
-              </li>
-            
-              <li>
-                <a href="../150/index.html">Riot Games</a>
-              </li>
-            
-              <li>
-                <a href="../151/index.html">Robinhood</a>
-              </li>
-            
-              <li>
-                <a href="../152/index.html">Roblox</a>
-              </li>
-            
-              <li>
-                <a href="../153/index.html">Rubrik</a>
-              </li>
-            
-              <li>
-                <a href="../154/index.html">Salesforce</a>
-              </li>
-            
-              <li>
-                <a href="../155/index.html">Samsung</a>
-              </li>
-            
-              <li>
-                <a href="../156/index.html">Sapient</a>
-              </li>
-            
-              <li>
-                <a href="../157/index.html">Sap</a>
-              </li>
-            
-              <li>
-                <a href="../158/index.html">Servicenow</a>
-              </li>
-            
-              <li>
-                <a href="../159/index.html">Snapchat</a>
-              </li>
-            
-              <li>
-                <a href="../160/index.html">Snapdeal</a>
-              </li>
-            
-              <li>
-                <a href="../161/index.html">Splunk</a>
-              </li>
-            
-              <li>
-                <a href="../162/index.html">Spotify</a>
-              </li>
-            
-              <li>
-                <a href="../163/index.html">Square</a>
-              </li>
-            
-              <li>
-                <a href="../164/index.html">Sumologic</a>
-              </li>
-            
-              <li>
-                <a href="../165/index.html">Symantec</a>
-              </li>
-            
-              <li>
-                <a href="../166/index.html">Tableau</a>
-              </li>
-            
-              <li>
-                <a href="../167/index.html">Tandemg</a>
-              </li>
-            
-              <li>
-                <a href="../168/index.html">Tencent</a>
-              </li>
-            
-              <li>
-                <a href="../169/index.html">Tesla</a>
-              </li>
-            
-              <li>
-                <a href="../170/index.html">Thumbtack</a>
-              </li>
-            
-              <li>
-                <a href="../171/index.html">Traveloka</a>
-              </li>
-            
-              <li>
-                <a href="../172/index.html">Tripadvisor</a>
-              </li>
-            
-              <li>
-                <a href="../173/index.html">Triplebyte</a>
-              </li>
-            
-              <li>
-                <a href="../174/index.html">Turvo</a>
-              </li>
-            
-              <li>
-                <a href="../175/index.html">Twilio</a>
-              </li>
-            
-              <li>
-                <a href="../176/index.html">Twitch</a>
-              </li>
-            
-              <li>
-                <a href="../177/index.html">Twitter</a>
-              </li>
-            
-              <li>
-                <a href="../178/index.html">Two Sigma</a>
-              </li>
-            
-              <li>
-                <a href="../179/index.html">Uber</a>
-              </li>
-            
-              <li>
-                <a href="../180/index.html">Uipath</a>
-              </li>
-            
-              <li>
-                <a href="../181/index.html">United Health Group</a>
-              </li>
-            
-              <li>
-                <a href="../182/index.html">Valve</a>
-              </li>
-            
-              <li>
-                <a href="../183/index.html">Virtu</a>
-              </li>
-            
-              <li>
-                <a href="../184/index.html">Visa</a>
-              </li>
-            
-              <li>
-                <a href="../185/index.html">Vmware</a>
-              </li>
-            
-              <li>
-                <a href="../186/index.html">Walmart</a>
-              </li>
-            
-              <li>
-                <a href="../187/index.html">Wayfair</a>
-              </li>
-            
-              <li>
-                <a href="../188/index.html">Wish</a>
-              </li>
-            
-              <li>
-                <a href="../189/index.html">Works Applications</a>
-              </li>
-            
-              <li>
-                <a href="../190/index.html">Yahoo</a>
-              </li>
-            
-              <li>
-                <a href="../191/index.html">Yandex</a>
-              </li>
-            
-              <li>
-                <a href="../192/index.html">Yatra</a>
-              </li>
-            
-              <li>
-                <a href="../193/index.html">Yelp</a>
-              </li>
-            
-              <li>
-                <a href="../194/index.html">Zalando</a>
-              </li>
-            
-              <li>
-                <a href="../195/index.html">Zappos</a>
-              </li>
-            
-              <li>
-                <a href="../196/index.html">Zenefits</a>
-              </li>
-            
-              <li>
-                <a href="../197/index.html">Zillow</a>
-              </li>
-            
-              <li>
-                <a href="../198/index.html">Zoho</a>
-              </li>
-            
-              <li>
-                <a href="../199/index.html">Zscaler</a>
-              </li>
-            
-              <li>
-                <a href="../200/index.html">Zulily</a>
-              </li>
-            
-          </ol>
-      	</div>
-      </div>
-
-
-      <div class="col s12 m8 l9">
-        
-          <ol style="margin-left: 5px">
-            
-              <li>
-                
-                  <a href="https://leetcode.com/problems/minimum-moves-to-reach-target-with-rotations" style="color: #d9534f">Minimum Moves to Reach Target with Rotations</a>
-                
-              </li>
-            
-          </ol>
-        
-      </div>
-
+  <main>
+    <div class="band">
+      <svg class="spider" viewBox="0 -240 200 500" aria-hidden="true"><path d="M100 -240V36" stroke="var(--spider)" stroke-width="6"/><g fill="none" stroke="var(--spider)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><path d="M108 176 L132 196 L150 244 M107 170 L140 186 L166 232"/><path d="M92 176 L68 196 L50 244 M93 170 L60 186 L34 232"/><path d="M109 160 L140 128 L160 40 M109 164 L150 140 L178 58"/><path d="M91 160 L60 128 L40 40 M91 164 L50 140 L22 58"/></g><path d="M100 34 C128 34 140 66 137 96 C134 126 118 148 100 150 C82 148 66 126 63 96 C60 66 72 34 100 34Z" fill="var(--spider)"/><g fill="var(--band)"><path d="M78 52 Q100 42 122 52 L127 62 Q100 50 73 62Z"/><path d="M69 80 Q84 68 95 76 L95 90 Q80 84 68 94Z"/><path d="M131 80 Q116 68 105 76 L105 90 Q120 84 132 94Z"/><path d="M71 108 Q86 98 95 104 L95 116 Q84 114 76 120Z"/><path d="M129 108 Q114 98 105 104 L105 116 Q116 114 124 120Z"/><path d="M86 131 Q100 124 114 131 L107 139 Q100 136 93 139Z"/></g><ellipse cx="100" cy="167" rx="15" ry="18" fill="#fff" stroke="var(--spider)" stroke-width="6"/><g fill="#14130f"><circle cx="94" cy="176" r="2.6"/><circle cx="106" cy="176" r="2.6"/><circle cx="97" cy="169" r="1.8"/><circle cx="103" cy="169" r="1.8"/></g></svg>
+      <label class="company-picker">Company
+        <select id="company-select"></select>
+      </label>
+      <h1 id="heading">Kakao</h1>
+      <p id="progress-text"></p>
+      <progress id="progress" value="0" max="1" aria-labelledby="progress-text"></progress>
     </div>
 
+    <div class="list">
+      <div class="filters">
+        <input id="search" type="search" placeholder="Search problems" aria-label="Search problems">
+        <select id="level" aria-label="Difficulty">
+          <option value="">Any difficulty</option>
+          <option>Easy</option><option>Medium</option><option>Hard</option>
+        </select>
+        <select id="status" aria-label="Status">
+          <option value="">Any status</option>
+          <option value="unsolved">Unsolved</option>
+          <option value="solved">Solved</option>
+        </select>
+        <select id="sort" aria-label="Sort by">
+          <option value="asked">Most asked first</option>
+          <option value="title">Title A–Z</option>
+          <option value="level">Easiest first</option>
+        </select>
+      </div>
 
-	
-	<script type="text/javascript">
-      document.addEventListener('DOMContentLoaded', 
-        function() {
-          var elems = document.querySelectorAll('.sidenav');
-          M.Sidenav.init(elems);
-        });
-    </script>
+      <p id="count" role="status">Showing 1 problem</p>
+      <ol id="problems"><li><a href="https://leetcode.com/problems/minimum-moves-to-reach-target-with-rotations">Minimum Moves to Reach Target with Rotations</a><span class="Hard">Hard</span></li></ol>
+      <noscript>Search, filters and solved marks need JavaScript.</noscript>
+
+      <footer>
+        Lists captured October 2021, so newer questions are missing. Solved marks are saved only in this browser.
+        Not affiliated with LeetCode.
+        <br>Forked from <a href="https://github.com/abhaydrag/abhaydrag.github.io">abhaydrag/abhaydrag.github.io</a>.
+      </footer>
+    </div>
+  </main>
+</div>
+<script src="../static/ui/app.js"></script>
 
     <!-- Google Ads -->
     <script async src="../../pagead2.googlesyndication.com/pagead/js/f.txt"></script>
